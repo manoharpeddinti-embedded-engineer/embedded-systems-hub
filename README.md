@@ -51,6 +51,9 @@ One link for learning embedded systems, VLSI, interview preparation, projects, a
 15. **[Embedded, VLSI & Linux Learning Resources](LEARNING-RESOURCES.md)**
     A curated library of 112 learning resources, including YouTube channels, blogs, official documentation, NPTEL and NIELIT courses, coding practice, embedded labs and VLSI tools. Choose a video, reference and exercise for each concept.
 
+16. **[Embedded Systems Resume Template (PDF)](Embedded-Systems-Resume-Template.pdf)**
+    A two-page example for firmware, RTOS, device driver and board bring-up roles. Replace the sample details with your own projects and experience.
+
 ## How to use this hub
 
 Start with **1** if your target is chip design, or **2** if your target is embedded engineering. Use **3** if you are deciding between them. Build your C foundation with **4**, then practise with **5** and **6**. Use **7** and **8** for career research.
